@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Problem1.Tests/Problem1.Tests.csproj" Id="1cdf1053-d9b7-457d-ad06-6746ff117ccb" />
+  <Project Path="Problem1/Problem1.csproj" />
+  <Project Path="Problem2.Tests/Problem2.Tests.csproj" Id="333e8cfe-66af-40cc-9470-202326f83ef3" />
+  <Project Path="Problem2/Problem2.csproj" Id="26bcb764-8059-4bc6-ac3f-3d50ac874171" />
+  <Project Path="Problem3.Tests/Problem3.Tests.csproj" Id="d8bdefdf-0014-4f1d-ad64-8974761e4245" />
+  <Project Path="Problem3/Problem3.csproj" Id="f03984dc-93ad-4470-9fda-427eec1062d4" />
+</Solution>
